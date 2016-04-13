@@ -10,7 +10,7 @@ O aplicativo para cel é para os cidadãos avaliar a execução de convênios de
 
 ## 2. Módulo Web
 
-# 2.1 Módulo Web Governo
+### 2.1 Módulo Web Governo
 
 Esse módulo permite o governo federal visualizar as avaliações feitas pelos usuários. Mostra um ranking dos convênios que foram mais mal avaliados. Ao clicar no número co convênio é possível ver os motivos que fizeram com que o convênio fosse reprovado.  
 
@@ -21,7 +21,7 @@ Para verificar essa funcionalidade:
 3. Digite no campo CPF do gestor: 11111111111
 4. Digite no campo senha: 123456
 
-# 2.2 Módulo Web Convenente
+### 2.2 Módulo Web Convenente
 
 Esse módulo também permite ao CONVENENTE acessar os convênios gerenciados por um determinado gestor e incluir imagens, como por exemplo, fotos e notas fiscais. Essas informações podem ser utilizadas para uma maior transparência.
 
