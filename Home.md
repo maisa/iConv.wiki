@@ -16,11 +16,11 @@ O aplicativo possibilita aos cidadãos consultar e avaliar convênios disponíve
 
 **Ambiente de desenvolvimento**
 
-Linguagem de Programação: Java
-IDE: Eclipse Kepler
-JDK: 1.8.0_73
-Servidor de Aplicação: Tomcat 7
-Gerenciador de Banco de Dados: MySql 5.7
+* Linguagem de Programação: Java
+* IDE: Eclipse Kepler
+* JDK: 1.8.0_73
+* Servidor de Aplicação: Tomcat 7
+* Gerenciador de Banco de Dados: MySql 5.7
 
 
 ### 3.1 Módulo Web Governo
@@ -46,7 +46,6 @@ Para verificar essa funcionalidade:
 3. Digite no campo CPF do gestor: 81421796287
 4. Digite no campo senha: 123456
 5. Clique no botão "Entrar"
-
 
 
 
