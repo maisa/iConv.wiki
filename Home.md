@@ -8,7 +8,7 @@ O iConv engloba um aplicativo para celular (sistemas Android e iOS) e uma aplica
 
 O aplicativo para celular é para os cidadãos avaliar a execução de convênios de seu interesse e a aplicação web é utilizada pelo governo federal e os convenentes para acompanhar o retorno dos dados gerados pelas avaliações do cidadãos.
 
-## 2. App Cidadão (Pastas App_iOS e App_android)
+## 2. App Cidadão (Pastas App_Android e App_iOS)
 
 O aplicativo possibilita aos cidadãos consultar e avaliar convênios disponíveis no SICONV .
 
