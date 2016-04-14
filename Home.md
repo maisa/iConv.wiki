@@ -14,7 +14,7 @@ O aplicativo possibilita aos cidadãos consultar e avaliar convênios disponíve
 
 ## 3. Módulo Web (Pasta App_web)
 
-**Ambiente de desenvolvimento**
+**Ambiente de Desenvolvimento**
 
 * Linguagem de Programação: Java
 * IDE: Eclipse Kepler
