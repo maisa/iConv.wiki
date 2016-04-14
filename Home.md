@@ -24,6 +24,7 @@ Para verificar essa funcionalidade:
 2. Clique no botão "Acessar"
 3. Digite no campo CPF do gestor: 11111111111
 4. Digite no campo senha: 123456
+5. Clique no botão "Entrar"
 
 ### 3.2 Módulo Web Convenente
 
@@ -35,6 +36,7 @@ Para verificar essa funcionalidade:
 2. Clique no botão "Acessar"
 3. Digite no campo CPF do gestor: 81421796287
 4. Digite no campo senha: 123456
+5. Clique no botão "Entrar"
 
 
 
