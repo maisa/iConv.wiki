@@ -14,6 +14,15 @@ O aplicativo possibilita aos cidadãos consultar e avaliar convênios disponíve
 
 ## 3. Módulo Web (Pasta App_web)
 
+**Ambiente de desenvolvimento**
+
+Linguagem de Programação: Java
+IDE: Eclipse Kepler
+JDK: 1.8.0_73
+Servidor de Aplicação: Tomcat 7
+Gerenciador de Banco de Dados: MySql 5.7
+
+
 ### 3.1 Módulo Web Governo
 
 Esse módulo permite o governo federal visualizar as avaliações feitas pelos usuários. Mostra um ranking dos convênios que foram mais mal avaliados. Ao clicar no número do convênio é possível ver os motivos que fizeram com que o convênio fosse reprovado.  
@@ -37,7 +46,6 @@ Para verificar essa funcionalidade:
 3. Digite no campo CPF do gestor: 81421796287
 4. Digite no campo senha: 123456
 5. Clique no botão "Entrar"
-
 
 
 
