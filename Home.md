@@ -1,6 +1,6 @@
 #Bem-vindo à wiki do iConv!
 
-## 1. O que é?
+## 1. Sobre o iConv
 
 Solução multiplataforma que permite ao cidadão contribuir com o controle da execução dos convênios firmados com a União e aos órgãos controladores uma nova fonte de indícios de malversação do dinheiro público.
 
@@ -8,11 +8,15 @@ O iConv engloba um aplicativo para celular (sistemas Android e iOS) e uma aplica
 
 O aplicativo para celular é para os cidadãos avaliar a execução de convênios de seu interesse e a aplicação web é utilizada pelo governo federal e os convenentes para acompanhar o retorno dos dados gerados pelas avaliações do cidadãos.
 
-## 2. Módulo Web
+## 2. App Cidadão (Pastas App_iOS e App_android)
 
-### 2.1 Módulo Web Governo
+O aplicativo possibilita aos cidadãos consultar e avaliar convênios disponíveis no SICONV .
 
-Esse módulo permite o governo federal visualizar as avaliações feitas pelos usuários. Mostra um ranking dos convênios que foram mais mal avaliados. Ao clicar no número co convênio é possível ver os motivos que fizeram com que o convênio fosse reprovado.  
+## 3. Módulo Web (Pasta App_web)
+
+### 3.1 Módulo Web Governo
+
+Esse módulo permite o governo federal visualizar as avaliações feitas pelos usuários. Mostra um ranking dos convênios que foram mais mal avaliados. Ao clicar no número do convênio é possível ver os motivos que fizeram com que o convênio fosse reprovado.  
 
 Para verificar essa funcionalidade:
 
@@ -21,7 +25,7 @@ Para verificar essa funcionalidade:
 3. Digite no campo CPF do gestor: 11111111111
 4. Digite no campo senha: 123456
 
-### 2.2 Módulo Web Convenente
+### 3.2 Módulo Web Convenente
 
 Esse módulo também permite ao CONVENENTE acessar os convênios gerenciados por um determinado gestor e incluir imagens, como por exemplo, fotos e notas fiscais. Essas informações podem ser utilizadas para uma maior transparência.
 
