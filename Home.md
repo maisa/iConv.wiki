@@ -43,8 +43,8 @@ Para verificar essa funcionalidade:
 
 1. Acesse a url: [http://convenios.jelasticlw.com.br/iConv/](http://convenios.jelasticlw.com.br/iConv/)
 2. Clique no botão "Acessar"
-3. Digite no campo CPF do gestor: 81421796287
-4. Digite no campo senha: 123456
+3. Digite no campo CPF do gestor: [cpf do gestor]
+4. Digite no campo senha: [senha]
 5. Clique no botão "Entrar"
 
 
